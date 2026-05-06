@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "../../html&css/catfact"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "e commerse"
+	}
+}
